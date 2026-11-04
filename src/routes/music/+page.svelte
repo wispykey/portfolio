@@ -5,7 +5,7 @@
 
 <section>
     <h2>Soundtracks</h2>
-    <p>I write soundtracks for games. Here are some samples:</p>
+    <p>I write soundtracks, mostly for small games so far:</p>
     <iframe
         width="100%"
         height="450"

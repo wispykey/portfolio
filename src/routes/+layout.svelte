@@ -7,7 +7,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>wispykey.com</title>
+	<title>wispykey || games & audio</title>
 </svelte:head>
 
 <nav>

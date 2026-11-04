@@ -1,15 +1,12 @@
 <h1>Projects</h1>
 
 <section>
-    <h2>Audio</h2>
-    <p>I integrate audio systems into games.</p>
-
     <div class="projects-container">
         <div class="project">
-            <h3>Harmonic Hustle</h3>
+            <h2>Harmonic Hustle</h2>
             <p>
-                Audio-visual synchronization, a custom beatmap format, and
-                original audio assets. [C++/OpenGL]
+                Rhythm game; implemented audio-visual synchronization and a
+                custom beatmap format. [C++/OpenGL]
             </p>
             <iframe
                 width="100%"
@@ -25,12 +22,9 @@
 </section>
 
 <section>
-    <h2>Game Design</h2>
-    <p>I develop small games.</p>
-
     <div class="projects-container">
         <div class="project">
-            <h3>Sprout Scout</h3>
+            <h2>Sprout Scout</h2>
             <p>
                 Puzzle-platformer game; manipulate aggressive tree branches to
                 forge the path forward. [Godot]
@@ -51,7 +45,7 @@
             >
         </div>
         <div class="project">
-            <h3>Pacemaker</h3>
+            <h2>Pacemaker</h2>
             <p>
                 Rhythm-action game; keep a steady beat while dodging enemy
                 attacks to survive. [Godot]
@@ -70,6 +64,22 @@
                     >Download on itch.io</a
                 ></button
             >
+        </div>
+        <div class="project">
+            <h2>VFX</h2>
+            <p>
+                I looove elemental magic, so I am learning to make my own VFX.
+                [Godot]
+            </p>
+            <iframe
+                width="100%"
+                src="https://www.youtube.com/embed/hUUX9iWeVOg?si=yx7o6c5y8qWy3ULb"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+            ></iframe>
         </div>
     </div>
 </section>
