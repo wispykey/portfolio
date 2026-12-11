@@ -15,6 +15,7 @@
 		<li><a href={resolve("/projects")}>Projects</a></li>
 		<li><a href={resolve("/music")}>Music</a></li>
 		<li><a href={resolve("/contact")}>Contact</a></li>
+		<li><a href={resolve("/tools")}>Tools</a></li>
 	</ul>
 </nav>
 

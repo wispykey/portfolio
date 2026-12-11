@@ -1,10 +1,11 @@
 <script lang="ts">
     import { onDestroy, onMount } from "svelte";
     import { TempoMarkings } from "./tempo-markings";
+    import { asset } from "$app/paths";
 
     // Loading samples based on Web Audio API docs instead of using <audio> elements
-    const METRONOME_HIGH_CLICK_FILE_PATH = "/metronome_click_F4.wav";
-    const METRONOME_LOW_CLICK_FILE_PATH = "/metronome_click_F3.wav";
+    const METRONOME_HIGH_CLICK_FILE_PATH = `${asset("/metronome_click_F4.wav")}`;
+    const METRONOME_LOW_CLICK_FILE_PATH = `${asset("/metronome_click_F3.wav")}`;
     let metronomeHighClick: AudioBuffer;
     let metronomeLowClick: AudioBuffer;
 
