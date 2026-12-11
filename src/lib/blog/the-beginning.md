@@ -2,6 +2,7 @@
 title: The beginning
 created: "Tue, Aug 18 2026"
 description: ""
+published: false
 ---
 
 In the past I have started many projects, but finished few. 

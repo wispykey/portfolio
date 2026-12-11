@@ -1,3 +1,5 @@
+import { resolve } from "$app/paths";
+
 export async function load() {
     let a = 4;
     const allPostFiles = import.meta.glob(`/src/lib/blog/*.md`);
@@ -8,9 +10,9 @@ export async function load() {
             // How to type this?? Using 'any' to suppress the Promise<unknown>
             const { metadata } = await resolver() as any;
             // This match guarantee depends on the glob being correct
-            const fileNameMatch = path.match(/\/[^/]*$/)!;
+            const fileNameMatch = path.match(/[^/]*$/)!;
             const slug = fileNameMatch[0].slice(0, -3);
-            const postPath = `/blog${slug}`;
+            const postPath = resolve(`/blog/[slug]`,{ slug });
 
             return {
                 meta: metadata,
@@ -21,6 +23,6 @@ export async function load() {
 
     return {
         posts:
-            allPosts
+            allPosts.filter((post) => post.meta.published)
     };
 };

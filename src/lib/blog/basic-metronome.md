@@ -2,6 +2,7 @@
 title: "Creating a basic metronome using Web Audio API"
 created: "Thurs, Aug 20 2026"
 description: "How do we schedule audio samples to play on every beat?"
+published: true
 ---
 
 My first naive approach was to use `setTimeout`:

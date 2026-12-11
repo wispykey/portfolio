@@ -18,6 +18,10 @@ export async function load({ params }) {
     const postContents = await postResolver() as any;
     const { metadata, default: content } = postContents;
 
+    if (!metadata.published) {
+        error(404, "Post not found");
+    }
+
     return {
         content,
         title: metadata.title,
